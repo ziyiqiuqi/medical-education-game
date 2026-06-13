@@ -1,0 +1,118 @@
+{
+  "systems": [
+    {
+      "systemName": "呼吸系统",
+      "systemNameEnglish": "Respiratory System",
+      "organs": [
+        {
+          "organId": "lung_left",
+          "organName": "左肺",
+          "organNameEnglish": "Left Lung",
+          "description": "左肺是呼吸系统的重要器官，负责气体交换。左肺比右肺稍小，以容纳心脏。",
+          "system": "呼吸系统",
+          "points": 10
+        },
+        {
+          "organId": "lung_right",
+          "organName": "右肺",
+          "organNameEnglish": "Right Lung",
+          "description": "右肺比左肺稍大，分为三个肺叶。负责呼吸气体的交换。",
+          "system": "呼吸系统",
+          "points": 10
+        },
+        {
+          "organId": "trachea",
+          "organName": "气管",
+          "organNameEnglish": "Trachea",
+          "description": "气管是连接喉咙和肺的管道，直径约1.5-2厘米。",
+          "system": "呼吸系统",
+          "points": 8
+        },
+        {
+          "organId": "larynx",
+          "organName": "喉",
+          "organNameEnglish": "Larynx",
+          "description": "喉是呼吸道的一部分，包含声带，负责发音。",
+          "system": "呼吸系统",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "systemName": "循环系统",
+      "systemNameEnglish": "Circulatory System",
+      "organs": [
+        {
+          "organId": "heart",
+          "organName": "心脏",
+          "organNameEnglish": "Heart",
+          "description": "心脏是泵血器官，约拳头大小，位于胸腔左侧。每天跳动约10万次。",
+          "system": "循环系统",
+          "points": 15
+        },
+        {
+          "organId": "artery_aorta",
+          "organName": "主动脉",
+          "organNameEnglish": "Aorta",
+          "description": "主动脉是人体最大的动脉，直径约2.5厘米。",
+          "system": "循环系统",
+          "points": 12
+        },
+        {
+          "organId": "vein_vena_cava",
+          "organName": "上下腔静脉",
+          "organNameEnglish": "Vena Cava",
+          "description": "腔静脉是人体最大的静脉，负责将静脉血回流到心脏。",
+          "system": "循环系统",
+          "points": 12
+        }
+      ]
+    },
+    {
+      "systemName": "消化系统",
+      "systemNameEnglish": "Digestive System",
+      "organs": [
+        {
+          "organId": "stomach",
+          "organName": "胃",
+          "organNameEnglish": "Stomach",
+          "description": "胃是J形肌肉器官，负责分解和消化食物。容量约1-4升。",
+          "system": "消化系统",
+          "points": 10
+        },
+        {
+          "organId": "small_intestine",
+          "organName": "小肠",
+          "organNameEnglish": "Small Intestine",
+          "description": "小肠长约5-6米，是营养吸收的主要场所。",
+          "system": "消化系统",
+          "points": 10
+        },
+        {
+          "organId": "large_intestine",
+          "organName": "大肠",
+          "organNameEnglish": "Large Intestine",
+          "description": "大肠长约1.5米，负责吸收水分和形成粪便。",
+          "system": "消化系统",
+          "points": 10
+        },
+        {
+          "organId": "liver",
+          "organName": "肝脏",
+          "organNameEnglish": "Liver",
+          "description": "肝脏是最大的内脏器官，重约1.5公斤，具有代谢、解毒等多种功能。",
+          "system": "消化系统",
+          "points": 15
+        },
+        {
+          "organId": "pancreas",
+          "organName": "胰腺",
+          "organNameEnglish": "Pancreas",
+          "description": "胰腺是消化和内分泌器官，分泌胰液和激素。",
+          "system": "消化系统",
+          "points": 12
+        }
+      ]
+    }
+  ]
+}

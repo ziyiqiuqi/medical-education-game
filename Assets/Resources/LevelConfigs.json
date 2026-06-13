@@ -1,0 +1,54 @@
+{
+  "levels": [
+    {
+      "levelNumber": 1,
+      "systemName": "呼吸系统",
+      "levelTitle": "呼吸系统基础",
+      "organIds": ["lung_left", "lung_right", "trachea"],
+      "targetScore": 25,
+      "timeLimit": 300,
+      "difficulty": "Easy",
+      "description": "学习基本的呼吸系统器官"
+    },
+    {
+      "levelNumber": 2,
+      "systemName": "呼吸系统",
+      "levelTitle": "呼吸系统进阶",
+      "organIds": ["lung_left", "lung_right", "trachea", "larynx"],
+      "targetScore": 36,
+      "timeLimit": 300,
+      "difficulty": "Medium",
+      "description": "完整学习呼吸系统的所有主要器官"
+    },
+    {
+      "levelNumber": 3,
+      "systemName": "循环系统",
+      "levelTitle": "心脏与血管",
+      "organIds": ["heart", "artery_aorta", "vein_vena_cava"],
+      "targetScore": 39,
+      "timeLimit": 300,
+      "difficulty": "Medium",
+      "description": "学习循环系统的核心器官和血管"
+    },
+    {
+      "levelNumber": 4,
+      "systemName": "消化系统",
+      "levelTitle": "消化器官",
+      "organIds": ["stomach", "small_intestine", "large_intestine", "liver"],
+      "targetScore": 45,
+      "timeLimit": 300,
+      "difficulty": "Hard",
+      "description": "学习消化系统的所有主要器官"
+    },
+    {
+      "levelNumber": 5,
+      "systemName": "综合",
+      "levelTitle": "全身系统挑战",
+      "organIds": ["heart", "lung_left", "stomach", "liver", "pancreas"],
+      "targetScore": 57,
+      "timeLimit": 300,
+      "difficulty": "Expert",
+      "description": "综合多个系统的挑战关卡"
+    }
+  ]
+}
